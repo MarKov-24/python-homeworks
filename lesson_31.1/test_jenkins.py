@@ -13,6 +13,7 @@ def calculate_discount(price: float, discount_percent: float) -> float:
         (100.0, 10, 90.0),
         (250.0, 50, 125.0),
         (80.0, 0, 80.0),
+        (40.0, 0, 40.0),
     ],
 )
 def test_calculate_discount_valid(price, discount, expected):
