@@ -34,7 +34,7 @@ def test_database_connection(db_session):
         assert check_connection(db_session) is True
 
 
-@allure.feature("CRUD Operations")
+@allure.feature("CRUD Operations: Insert")
 def test_insert_and_select_result(db_session):
     with allure.step("Створення нового запису в БД"):
         created = save_result(
@@ -59,7 +59,7 @@ def test_insert_and_select_result(db_session):
         assert delete_result(db_session, created.id) is True
 
 
-@allure.feature("CRUD Operations")
+@allure.feature("CRUD Operations: Update")
 def test_update_result(db_session):
     with allure.step("Створення початкового запису зі статусом PENDING"):
         created = save_result(
@@ -81,7 +81,7 @@ def test_update_result(db_session):
         assert delete_result(db_session, created.id) is True
 
 
-@allure.feature("CRUD Operations")
+@allure.feature("CRUD Operations: Delete")
 def test_delete_result(db_session):
     with allure.step("Створення тимчасового запису для видалення"):
         created = save_result(
